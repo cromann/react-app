@@ -41,6 +41,8 @@ Run tests:
 npm test
 ```
 
+The project uses React Testing Library for component testing. Test files should be named with `.test.js` or `.spec.js` extensions.
+
 ## Project Structure
 
 ```
@@ -50,8 +52,10 @@ react-app/
 ├── src/
 │   ├── App.css
 │   ├── App.js
+│   ├── App.test.js
 │   ├── index.css
-│   └── index.js
+│   ├── index.js
+│   └── setupTests.js
 ├── .gitignore
 ├── package.json
 └── README.md
